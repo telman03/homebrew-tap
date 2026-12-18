@@ -1,6 +1,6 @@
 cask "clearpane" do
-  version "0.4.4"
-  sha256 "be24f3a3e813428d2e5acd74ecd346a173cbd1aa746d9535b29dab6154a7878f"
+  version "0.4.5"
+  sha256 "9e9ed7896e565d0f8b5aefe2885da6c92d99f30c675cdc875c08d7afcc8ea074"
 
   url "https://getclearpane.app/releases/Clearpane-#{version}.dmg"
   name "Clearpane"
